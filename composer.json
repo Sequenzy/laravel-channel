@@ -1,0 +1,9 @@
+{
+ "name":"sequenzy/laravel-channel",
+ "description":"Deliver Laravel notifications through the Sequenzy transactional email API",
+ "type":"library",
+ "license":"MIT",
+ "require":{"php":"^8.2","illuminate/http":"^12.0 || ^13.0","illuminate/notifications":"^12.0 || ^13.0","illuminate/support":"^12.0 || ^13.0","guzzlehttp/guzzle":"^7.9"},
+ "autoload":{"psr-4":{"Sequenzy\\Laravel\\":"src/"}},
+ "scripts":{"test":"php tests/channel.php"}
+}
