@@ -1,10 +1,9 @@
 # Sequenzy notifications for Laravel
 
-Deliver a Laravel 12 or 13 notification through the [Sequenzy](https://www.sequenzy.com) transactional API. Install the tagged GitHub package from your Laravel project.
+Deliver a Laravel 12 or 13 notification through the [Sequenzy](https://www.sequenzy.com) transactional API. Install the package from [Packagist](https://packagist.org/packages/sequenzy/laravel-channel) in your Laravel project.
 
 ```sh
-composer config repositories.sequenzy vcs https://github.com/Sequenzy/laravel-channel
-composer require sequenzy/laravel-channel:^1.0
+composer require sequenzy/laravel-channel
 ```
 
 In `config/services.php` add this entry. Set both variables through your deployment secrets. Use a verified sender and a key with transactional send access.
